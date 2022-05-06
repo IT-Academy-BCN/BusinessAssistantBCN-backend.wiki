@@ -1,7 +1,4 @@
-### <a name="interfaz">Interfaz de usuario</a>
-
 Módulo de FrontEnd:
-
 
 **1-Index-Top**
 ![1](images/1-Index-Top.png)
