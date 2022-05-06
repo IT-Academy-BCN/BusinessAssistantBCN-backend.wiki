@@ -1,6 +1,6 @@
 ### <a name="interfaz">Interfaz de usuario</a>
 
-Para mejor comprensión de flujo del aplicativo, véase el artículo con la [Interfaz de usuario](Interfaz_usuario.md)
+Módulo de FrontEnd:
 
 
 **1-Index-Top**
