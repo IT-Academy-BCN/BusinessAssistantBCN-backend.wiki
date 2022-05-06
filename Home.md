@@ -1,0 +1,22 @@
+# BusinessAssistantBCN - backend
+
+BusinessAssistantBarcelona es un asistente de negocio para emprendedores. Pretente facilitar la toma de decisiones para pequeños y medianos emprendedores y dar soporte en la realización de un estudio de mercado personalizado por el mismo usuario dentro de la ciudad de Barcelona. Además, le conecta con fuentes públicas de datos que apoyen su idea, tales como subvenciones, requerimientos, fondos disponibles y otra información que le permita canalizar su información para dibujar una perspectiva lo más amplia posible y evaluar la viabilidad de su proyecto. El usuario puede guardar toda la información que recabe en un área personal, así como descargarla en diversos formatos para su evaluación posterior.
+Finalmente, en una segunda fase se necesitará asesoramiento profesional personalizado para elaborar un plan de viabilidad como emprendedor (accesible desde la página).
+
+
+## Aspectos funcionales
+
+
+
+
+
+## Aspectos técnicos
+
+El backend del aplicativo está construido con Spring Framework en un entorno containerizado con multitud de microservicios, cuya responsabilidad detallamos a continuación:
+
+* BusinessAssistant-login. Contiene mecanismo de autenticación mediante JWT
+* BusinessAssistant-getcat. Provee información necesaria para el emprendedor, basada en las API públicas de https://datos.gob.es/es/catalogo/
+* BusinessAssistant-opendata. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
+* BusinessAssistant-mydata. Alberga el área privada del usuario
+* BusinessAssistant-usermanagement. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
+* BusinessAssistant-
