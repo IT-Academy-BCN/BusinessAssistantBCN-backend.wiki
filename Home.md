@@ -21,6 +21,7 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ### <a name="interfaz">Interfaz de usuario</a>
 
+1-Index-Top
 ![1](images/1-Index-Top.png)
 
 2-Index-Scroll.png
