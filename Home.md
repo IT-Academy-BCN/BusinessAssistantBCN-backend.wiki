@@ -21,7 +21,8 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ### <a name="interfaz">Interfaz de usuario</a>
 
-![(images/1-Index-Top.png)
+![1](images/1-Index-Top.png)
+
 2-Index-Scroll.png
 3-Index-LeftMenuNotLogged.png
 4-Index-LeftMenuLogged.png
@@ -37,6 +38,8 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 13-BusinessAssistant-Paso1a.png
 14-BusinessAssistant-Paso1b.png
 15-BusinessAssistant-VerResumen.png
+
+
 
 
 ## <a name="aspectostecnicos">Aspectos técnicos</a>
