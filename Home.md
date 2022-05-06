@@ -5,6 +5,7 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 
 * [Aspectos funcionales](#aspectosfuncionales)
 	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
+	- [Interfaz de usuario](#interfaz)
 * [Aspectos técnicos](#aspectostecnicos)
 
 
@@ -18,6 +19,25 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
+### <a name="interfaz">Interfaz de usuario</a>
+
+![(images/1-Index-Top.png)
+2-Index-Scroll.png
+3-Index-LeftMenuNotLogged.png
+4-Index-LeftMenuLogged.png
+5-LoginPage.png
+6-MyEnvironment-Menu.png
+7-LargeStablishments-Index.png
+8-LargeStablishments-Detail.png
+9-LargeStablishments-SaveSearchLogIn.png
+9-LargeStablishments-SaveSearchRegister.png
+10-SaveSearch.png
+11-SavedSearches.png
+12-BusinessAssistant-Paso1.png
+13-BusinessAssistant-Paso1a.png
+14-BusinessAssistant-Paso1b.png
+15-BusinessAssistant-VerResumen.png
+
 
 ## <a name="aspectostecnicos">Aspectos técnicos</a>
 
@@ -28,4 +48,3 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 * BusinessAssistant-opendata. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
 * BusinessAssistant-mydata. Alberga el área privada del usuario
 * BusinessAssistant-usermanagement. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
-* BusinessAssistant-
