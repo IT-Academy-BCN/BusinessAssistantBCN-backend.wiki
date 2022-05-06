@@ -21,8 +21,7 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ### <a name="interfaz">Interfaz de usuario</a>
 
-Para mejor comprensión de flujo del aplicativo, incluimos el flujo de FrontEnd en el artículo [Interfaz de usuario](/https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/Interfaz_usuario)
-
+Para mejor comprensión de flujo del aplicativo, incluimos el flujo de FrontEnd en el artículo [Interfaz de usuario](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/Interfaz_usuario)
 
 
 ## <a name="aspectostecnicos">Aspectos técnicos</a>
