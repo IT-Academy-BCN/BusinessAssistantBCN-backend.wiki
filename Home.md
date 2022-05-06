@@ -76,8 +76,8 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 El backend del aplicativo está construido con Spring Framework en un entorno containerizado con multitud de microservicios, cuya responsabilidad detallamos a continuación:
 
-* BusinessAssistant-login. Contiene mecanismo de autenticación mediante JWT
-* BusinessAssistant-getcat. Provee información necesaria para el emprendedor, basada en las API públicas de https://datos.gob.es/es/catalogo/
-* BusinessAssistant-opendata. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
-* BusinessAssistant-mydata. Alberga el área privada del usuario
-* BusinessAssistant-usermanagement. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
+* **BusinessAssistant-login**. Contiene mecanismo de autenticación mediante JWT
+* **BusinessAssistant-getcat**. Provee información necesaria para el emprendedor, basada en las API públicas de https://datos.gob.es/es/catalogo/
+* **BusinessAssistant-opendata**. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
+* **BusinessAssistant-mydata**. Alberga el área privada del usuario
+* **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
