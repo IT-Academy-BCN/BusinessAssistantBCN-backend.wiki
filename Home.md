@@ -14,12 +14,12 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 * Mi Entorno. Permite ejecutar búsquedas por gremio y zona para localizar posibles proveedores y potenciales competidores
 * VirtualAssistant. Inicializa la toma de datos para proveer información relevante para el usuario. Dirige el asistente para ayudarle en la toma de decisiones previas a la elaboración de un plan de negocio
 
-### Mapa de navegación opción 'Mi Entorno'
+### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
 
-## Aspectos técnicos
+## <a name="aspectostecnicos">Aspectos técnicos</a>
 
 El backend del aplicativo está construido con Spring Framework en un entorno containerizado con multitud de microservicios, cuya responsabilidad detallamos a continuación:
 
