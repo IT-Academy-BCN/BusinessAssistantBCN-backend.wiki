@@ -12,6 +12,7 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ### Mapa de navegación opción 'Mi Entorno'
 
+![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
 
 ## Aspectos técnicos
