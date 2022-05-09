@@ -1,5 +1,6 @@
-### [Wiki Català](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/CAT/Home.md)
 
-### [Wiki Castellano](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/)
+### [Wiki Català](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/)
 
-### [Wiki English](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/EN/Home)
+### [Wiki Castellano](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/BusinessAssistantBCN-Frontend-%5BCastellano%5D)
+
+### [Wiki English](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/BusinessAssistantBCN-Frontend-%5BEnglish%5D)
