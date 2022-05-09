@@ -27,7 +27,7 @@ Para mejor comprensión de flujo del aplicativo, incluimos el flujo de FrontEnd 
 El backend del aplicativo está construido con Spring Framework en un entorno containerizado con multitud de microservicios, cuya responsabilidad detallamos a continuación:
 
 * **BusinessAssistant-login**. Contiene mecanismo de autenticación mediante JWT
-* **BusinessAssistant-gencat**. Provee información necesaria para el emprendedor, basada en las API públicas de https://datos.gob.es/es/catalogo/
+* **BusinessAssistant-gencat**. Provee información necesaria para el emprendedor, basada en las API públicas de https://analisi.transparenciacatalunya.cat/
 * **BusinessAssistant-opendata**. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
 * **BusinessAssistant-mydata**. Alberga el área privada del usuario
 * **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
