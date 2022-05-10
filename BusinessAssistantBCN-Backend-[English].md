@@ -8,6 +8,7 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 	- [Interfaz de usuario](#interfaz)
 * [Aspectos técnicos](#aspectostecnicos)
 	- [Mecanismo de autenticación](#mecanismoautenticacion)
+	- [Detalle de funcionamiento microservicio Opendata](#opendata)
 
 
 ## <a name="aspectosfuncionales">Aspectos funcionales</a>
@@ -40,4 +41,7 @@ La API contiene los siguientes endpoints:
 
 ### <a name="mecanismoautenticacion">Mecanismo de autenticación</a>
 ![login_diagram](https://user-images.githubusercontent.com/1706861/167585523-477c8b56-b8fa-4b45-ac94-e07dd3c02b65.png)
+
+### <a name="opendata">Detalle de funcionamiento microservicio Opendata</a>
+![Arquitectura_Backend](https://user-images.githubusercontent.com/1706861/167586753-b466a822-f810-492a-9926-5d8d85ee11c5.png)
 
