@@ -7,6 +7,7 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
 	- [Interfaz de usuario](#interfaz)
 * [Aspectos técnicos](#aspectostecnicos)
+	- [Mecanismo de autenticación](#mecanismoautenticacion)
 
 
 ## <a name="aspectosfuncionales">Aspectos funcionales</a>
@@ -36,4 +37,7 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 
 La API contiene los siguientes endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/8650249/endpoints.xlsx)
+
+### <a name="mecanismoautenticacion">Mecanismo de autenticación</a>
+![login_diagram](https://user-images.githubusercontent.com/1706861/167585523-477c8b56-b8fa-4b45-ac94-e07dd3c02b65.png)
 
