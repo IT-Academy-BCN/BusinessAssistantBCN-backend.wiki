@@ -22,7 +22,7 @@ User can access two options from the home page:
 
 ### <a name="interface">User interface</a>
 
-Front-end workflow is included in this article for a better understanding of the application workflow. [User interface](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/Interfaz_usuario)
+Front-end workflow is included in this article for a better understanding of the application workflow. [User interface](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/Interfaz-De-Usuario)
 
 
 ## <a name="technicalaspects">Technical aspects</a>
