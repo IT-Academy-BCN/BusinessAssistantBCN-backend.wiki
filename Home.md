@@ -35,7 +35,7 @@ Per a una millor comprensió del flux de l'aplicatiu, incloem el flux de *FrontE
 
 ## <a name="aspectestecnics">Aspectes tècnics</a>
 
-El backend de l'aplicatiu està construït amb Srping Framework en un entorn contenidoritzat amb múltiples serveis, la responsabilitat dels quals detallem a continuació:
+El backend de l'aplicatiu està construït amb Spring Framework en un entorn contenidoritzat amb múltiples serveis, la responsabilitat dels quals detallem a continuació:
 
 * **BusinessAssistant-login**. Conté el mecanisme d'autenticació mitjançant JWT
 * **BusinessAssistant-gencat**. Proveeix informació necessària per a l'emprenedor, basat en les API públiques de https://analisi.transparenciacatalunya.cat/
