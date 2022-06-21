@@ -37,7 +37,7 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 * **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
 
 La API contiene los siguientes endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/8650249/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/8948228/endpoints.xlsx)
 
 ### <a name="mecanismoautenticacion">Mecanismo de autenticación</a>
 ![login_diagram](https://user-images.githubusercontent.com/1706861/167585523-477c8b56-b8fa-4b45-ac94-e07dd3c02b65.png)
