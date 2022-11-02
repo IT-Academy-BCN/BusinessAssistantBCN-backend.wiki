@@ -44,8 +44,7 @@ El backend de l'aplicatiu està construït amb Spring Framework en un entorn con
 * **BusinessAssistant-usermanagement**. Manega la gestió de perfils per a l'accés a l'aplicatiu i les àrees privades
 
 L'API conté els següents endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9858297/endpoints.xlsx)
-
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9919624/endpoints.xlsx)
 
 
 
