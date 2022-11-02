@@ -36,7 +36,7 @@ The back-end of the application is built with the spring frame in a containerise
 * **BusinessAssistant-usermanagement**. Manages profile management for accessing the application and private areas. 
 
 The API contains the following endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9858297/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9919624/endpoints.xlsx)
 
 ### <a name="authenticationmechanism">Authentication mechanism</a>
 ![login_diagram](https://user-images.githubusercontent.com/1706861/167585523-477c8b56-b8fa-4b45-ac94-e07dd3c02b65.png)
