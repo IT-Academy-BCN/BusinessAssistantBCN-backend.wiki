@@ -39,6 +39,6 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 La API contiene los siguientes endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
 
-### <a name="mecanismeautenticacio">Mecanisme d'autenticació</a>
+### <a name="mecanismeautenticacio">Mecanismo de autenticación</a>
 ![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
 
