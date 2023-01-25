@@ -28,10 +28,6 @@ L'usuari pot accedir a dues opcions des de la pàgina d'inici:
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
-### <a name="interficie">Interfície d'usuari</a>
-
-Per a una millor comprensió del flux de l'aplicatiu, incloem el flux de *FrontEnd* a l'article [Interfície d'usuari](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/Interfaz-de-Usuario)
-
 
 ## <a name="aspectestecnics">Aspectes tècnics</a>
 
