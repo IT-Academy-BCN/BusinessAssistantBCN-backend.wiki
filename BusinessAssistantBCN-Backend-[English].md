@@ -39,8 +39,4 @@ The API contains the following endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
 
 ### <a name="authenticationmechanism">Authentication mechanism</a>
-![login_diagram](https://user-images.githubusercontent.com/1706861/167585523-477c8b56-b8fa-4b45-ac94-e07dd3c02b65.png)
-
-### <a name="opendata">Opendata microservice operation detail</a>
-![Arquitectura_Backend](https://user-images.githubusercontent.com/1706861/167586753-b466a822-f810-492a-9926-5d8d85ee11c5.png)
-
+![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
