@@ -20,10 +20,6 @@ User can access two options from the home page:
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
-### <a name="interface">User interface</a>
-
-Front-end workflow is included in this article for a better understanding of the application workflow. [User interface](/IT-Academy-BCN/BusinessAssistantBCN-backend/wiki/Interfaz-De-Usuario)
-
 
 ## <a name="technicalaspects">Technical aspects</a>
 
