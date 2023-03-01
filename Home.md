@@ -42,6 +42,7 @@ El backend de l'aplicatiu està construït amb Spring Framework en un entorn con
 L'API conté els següents endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
 
+El Docker Registry del projecte està accessible en https://hub.docker.com/r/itacademybcn/businessassistant-bcn
 
 ### <a name="mecanismeautenticacio">Mecanisme d'autenticació</a>
 ![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
