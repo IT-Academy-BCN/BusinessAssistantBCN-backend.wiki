@@ -34,5 +34,7 @@ The back-end of the application is built with the spring frame in a containerise
 The API contains the following endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
 
+Docker Registry ot this project is available at https://hub.docker.com/r/itacademybcn/businessassistant-bcn
+
 ### <a name="authenticationmechanism">Authentication mechanism</a>
 ![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
