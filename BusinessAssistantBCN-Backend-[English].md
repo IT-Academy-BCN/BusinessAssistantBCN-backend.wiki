@@ -6,7 +6,7 @@ BusinessAssistantBarcelona is a business assistant wizard to entrepreneurs. It a
 	- [Navigation map option 'My Enviroment'](#myenviromentmap)
 	- [User interface](#interface)
 * [Technical aspects](#technicalaspects)
-	- [Authentication mechanism](#authenticationmechanism)
+	- [Architecture](#architecture)
 	- [Opendata microservice operation detail](#opendata)
 
 
@@ -36,5 +36,6 @@ The API contains the following endpoints:
 
 Docker Registry ot this project is available at https://hub.docker.com/r/itacademybcn/businessassistant-bcn
 
-### <a name="authenticationmechanism">Authentication mechanism</a>
-![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+### <a name="architecture">Architecture</a>
+
+![architecture](https://user-images.githubusercontent.com/1706861/223979142-bcc84e8f-ee6a-49e5-b06e-d14bd089c0da.png)
