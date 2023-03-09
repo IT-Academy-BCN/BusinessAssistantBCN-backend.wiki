@@ -13,7 +13,7 @@ Finalment, en una segona fase, es necessitarà assessorament professional person
 	- [Mapa de navegació opció 'El meu entorn'](#mapameuentorn)
 	- [Interfície d'usuari](#interficie)
 * [Aspectes tècnics](#aspectestecnics)
-	- [Mecanisme d'autenticació](#mecanismeautenticacio)
+	- [Arquitectura](#architecture)
 	- [Detall de funcionament del microservei Opendata](#opendata)
 
 
@@ -44,6 +44,7 @@ L'API conté els següents endpoints:
 
 El Docker Registry del projecte està accessible en https://hub.docker.com/r/itacademybcn/businessassistant-bcn
 
-### <a name="mecanismeautenticacio">Mecanisme d'autenticació</a>
-![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+### <a name="architecture">Arquitectura</a>
+
+![architecture](https://user-images.githubusercontent.com/1706861/223979142-bcc84e8f-ee6a-49e5-b06e-d14bd089c0da.png)
 
