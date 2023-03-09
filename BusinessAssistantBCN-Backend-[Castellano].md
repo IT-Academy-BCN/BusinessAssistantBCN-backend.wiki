@@ -7,7 +7,7 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
 	- [Interfaz de usuario](#interfaz)
 * [Aspectos técnicos](#aspectostecnicos)
-	- [Mecanismo de autenticación](#mecanismoautenticacion)
+	- [Arquitectura](#architecture)
 	- [Detalle de funcionamiento microservicio Opendata](#opendata)
 
 
@@ -37,6 +37,8 @@ La API contiene los siguientes endpoints:
 
 El Docker Registry del proyecto esta accessible en https://hub.docker.com/r/itacademybcn/businessassistant-bcn
 
-### <a name="mecanismeautenticacio">Mecanismo de autenticación</a>
-![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+### <a name="architecture">Arquitectura</a>
+
+![architecture](https://user-images.githubusercontent.com/1706861/223979142-bcc84e8f-ee6a-49e5-b06e-d14bd089c0da.png)
+
 
