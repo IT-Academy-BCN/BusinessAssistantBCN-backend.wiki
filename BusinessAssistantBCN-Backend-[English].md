@@ -32,7 +32,7 @@ The back-end of the application is built with the spring frame in a containerise
 * **BusinessAssistant-usermanagement**. Manages profile management for accessing the application and private areas. 
 
 The API contains the following endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/11199261/endpoints.xlsx)
 
 Docker Registry ot this project is available at https://hub.docker.com/r/itacademybcn/businessassistant-bcn
 
