@@ -33,7 +33,7 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 * **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
 
 La API contiene los siguientes endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/11199261/endpoints.xlsx)
 
 El Docker Registry del proyecto esta accessible en https://hub.docker.com/r/itacademybcn/businessassistant-bcn
 
